@@ -34,11 +34,11 @@ GAFOR Bereich LBZ Berlin 05.12.2026
 
 Gebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC
 
-11  Mecklenburgisches Tiefland  X ISOL FZFG  X ISOL FZFG  X ISOL FZFG
+11  Mecklenburgisches Tiefland  X ISOL FZDZ  X ISOL FZDZ  X ISOL FZDZ
 
-12  Vorpommern  X ISOL FG  X ISOL FG  X ISOL FZFG
+12  Vorpommern  X ISOL FG  X ISOL FZDZ  X ISOL FZDZ
 
-13  Westliche Mecklenburgische Seenplatte und Prignitz  X ISOL FZDZ  X ISOL FZFG  X ISOL FZFG
+13  Westliche Mecklenburgische Seenplatte und Prignitz  X ISOL FZDZ  X ISOL FZDZ  X ISOL FZDZ
 
 14  Östliche Mecklenburgische Seenplatte und Uckermark  X ISOL FZDZ  X ISOL FZDZ  X ISOL FZDZ
 
@@ -46,13 +46,13 @@ Gebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC
 
 16  Fläming  X ISOL FZDZ  X ISOL FZDZ  X ISOL FZDZ
 
-17  Havelland  X ISOL FZDZ  X ISOL FZFG  X ISOL FZFG
+17  Havelland  X ISOL FZDZ  X ISOL FZDZ  X ISOL FZDZ
 
 18  Barnim und Oderbruch  X ISOL FZDZ  X ISOL FZDZ  X ISOL FZDZ
 
 19  Dahme-Spree-Gebiet und Gubener Waldland  X ISOL FZDZ  X ISOL FZDZ  X ISOL FZDZ
 
-20  Magdeburger Börde und Nördliches Harzvorland  X ISOL FZFG  X ISOL FZFG  X ISOL FZFG
+20  Magdeburger Börde und Nördliches Harzvorland  X ISOL FZFG  X ISOL FZDZ  X ISOL FZDZ
 
 21  Harz  X ISOL FZFG  X ISOL FZFG  X ISOL FZFG
 
@@ -60,9 +60,9 @@ Gebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC
 
 23  Niederlausitzer Heiden  X ISOL FZDZ  X ISOL FZDZ  X ISOL FZDZ
 
-24  Thüringer Becken  X ISOL FZFG  X ISOL FZFG  X ISOL FZFG
+24  Thüringer Becken  X ISOL FZDZ  X ISOL FZDZ  X ISOL FZDZ
 
-25  Mittelsächsisches Hügelland  X ISOL FZFG  X ISOL FZFG  X ISOL FZFG
+25  Mittelsächsisches Hügelland  X ISOL FZDZ  X ISOL FZDZ  X ISOL FZDZ
 
 26  Oberlausitz und Lausitzer Gebirge  X ISOL FZDZ  X ISOL FZDZ  X ISOL FZDZ
 
@@ -76,23 +76,23 @@ GAFOR Bereich RWZ Essen 05.12.2026
 
 Gebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC
 
-31  Niederrheinisches Tiefland  M2  D1  D1
+31  Niederrheinisches Tiefland  M2  M2  M5 ISOL FG
 
-32  Münsterland  X  M2  M2
+32  Münsterland  X  M2  M5 ISOL FG
 
 33  Ruhrgebiet und Ostwestfalen  M2  D1  D1
 
-34  Niederrheinische Bucht  D1  D1  D1
+34  Niederrheinische Bucht  D1  C  C
 
-35  Bergisches Land  M2  M2  D1 ISOL FZFG
+35  Bergisches Land  M2  C  C ISOL FZFG
 
 36  Sauerland  M2  C  C ISOL FZFG
 
-37  Eifel  M2  M2  M2 ISOL FZFG
+37  Eifel  M2  D1  D1 ISOL FZFG
 
-38  Neuwieder Becken  D1  D1  D1 ISOL FG
+38  Neuwieder Becken  D1  C  C ISOL FG
 
-39  Westerwald  M2  M2  M2 ISOL FZFG
+39  Westerwald  M2  C  M2 ISOL FZFG
 
 GAFOR-Einstufung FWZ Frankfurt
 
@@ -102,27 +102,27 @@ Gebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC
 
 41  Hunsrück  X  X  X
 
-42  Taunus  O  O  D1
+42  Taunus  C  C  D1
 
-43  Nordhessisches Bergland und Vogelsberg  X  M2  M2
+43  Nordhessisches Bergland und Vogelsberg  M2  M2  M2
 
 44  Rheinpfalz und Saarland  X  M2  M2
 
-45  Rhein-Main-Gebiet und Wetterau  D1  D1  O
+45  Rhein-Main-Gebiet und Wetterau  C  C  O
 
-46  Odenwald und Spessart  M2  D1  D1
+46  Odenwald und Spessart  C  C  D1
 
 47  Rhön  C  C  O
 
-50  Südlicher Oberrheingraben  M2  D1  D1
+50  Südlicher Oberrheingraben  D1  D1  D1
 
-51  Mittlerer Oberrheingraben  D1  D1  O
+51  Mittlerer Oberrheingraben  C  C  C
 
-52  Kraichgau  D1  C  C
+52  Kraichgau  C  C  C
 
-53  Oberer und mittlerer Neckarraum  M2  O  C
+53  Oberer und mittlerer Neckarraum  D1  O  O
 
-61  Schwarzwald  M2  O  O
+61  Schwarzwald  D1  O  O
 
 GAFOR-Einstufung LBZ Muenchen
 
@@ -136,17 +136,17 @@ Gebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC
 
 56  Mittelfranken  M2  C  C
 
-57  Oberfranken  X  C  C
+57  Oberfranken  O  O  C
 
-58  Frankenwald und Fichtelgebirge  M6 ISOL FZFG  D3 ISOL FZFG  O ISOL FZFG
+58  Frankenwald und Fichtelgebirge  D3 ISOL FZFG  D3 ISOL FZFG  D3 ISOL FZFG
 
 62  Schwäbische Alb  X ISOL FZFG  X ISOL FZFG  X ISOL FZFG
 
-63  Fränkische Alb  X  X  C ISOL FZFG
+63  Fränkische Alb  X  X  X ISOL FZFG
 
-64  Oberpfälzer Wald  M5  O  X ISOL FZFG
+64  Oberpfälzer Wald  O  O  X ISOL FZFG
 
-71  Bodenseeraum  M2  M2  M2
+71  Bodenseeraum  M5  M2  M2
 
 72  Schwäbische Hochebene  X  X  X ISOL FZFG
 
@@ -156,7 +156,7 @@ Gebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC
 
 75  Östliche Donau- und Naabniederung  X  M2  X ISOL FZFG
 
-76  Bayerischer Wald  X  X  X ISOL FZFG
+76  Bayerischer Wald  X  O  X ISOL FZFG
 
 81  Westliches Alpenvorland  X  X  X ISOL FZFG
 

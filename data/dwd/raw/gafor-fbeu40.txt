@@ -4,25 +4,25 @@ GAFOR-Einstufung LBZ Hamburg
 
 GAFOR Bereich LBZ Hamburg 07.12.2026
 
-Gebiet  Name  09-11 UTC  11-13 UTC  13-15 UTC
+Gebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC
 
-00  Deutsche Bucht  O  O  O
+00  Deutsche Bucht  O  D1 ISOL RADZ  M5 ISOL RADZ
 
-01  Ostfriesland  M6 ISOL FG  D3  O
+01  Ostfriesland  O ISOL FG  O  M5 ISOL RADZ
 
-02  Nordfriesland-Dithmarschen  M6 ISOL FG  D3  O
+02  Nordfriesland-Dithmarschen  O  O ISOL RADZ  M5 ISOL RADZ
 
-03  Schleswig-Holsteinische Geest  X ISOL FG  M8  D1
+03  Schleswig-Holsteinische Geest  X ISOL FG  M8 ISOL RADZ  M8 ISOL RADZ
 
-04  Schleswig-Holsteinisches Hügelland  X ISOL FG  X  X
+04  Schleswig-Holsteinisches Hügelland  X ISOL FG  X ISOL RADZ  X ISOL RADZ
 
-05  Nordwestliches Niedersachsen  M6 ISOL FG  D3  O
+05  Nordwestliches Niedersachsen  O  O  O
 
-06  Lüneburger Heide  X ISOL FZFG  X  X
+06  Lüneburger Heide  X ISOL FG  X ISOL FG  X ISOL FG
 
-07  Westliches Niedersachsen  M7 ISOL FG  D4  D3
+07  Westliches Niedersachsen  D4  D4  M5
 
-08  Hannover und Braunschweig  X ISOL FG  X  M5
+08  Hannover und Braunschweig  X ISOL FG  X ISOL FG  M8 ISOL FG
 
 09  Teutoburger Wald  X ISOL FG  X ISOL FG  X ISOL FG
 
@@ -32,11 +32,11 @@ GAFOR-Einstufung LBZ Berlin
 
 GAFOR Bereich LBZ Berlin 07.12.2026
 
-Gebiet  Name  09-11 UTC  11-13 UTC  13-15 UTC
+Gebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC
 
-11  Mecklenburgisches Tiefland  X ISOL DZ  M5 ISOL DZ  M5 ISOL DZ
+11  Mecklenburgisches Tiefland  X ISOL DZ  X ISOL DZ  X ISOL DZ
 
-12  Vorpommern  X ISOL DZ  M5 ISOL DZ  M5 ISOL DZ
+12  Vorpommern  X ISOL DZ  X ISOL DZ  X ISOL DZ
 
 13  Westliche Mecklenburgische Seenplatte und Prignitz  X ISOL DZ  X ISOL DZ  X ISOL DZ
 
@@ -44,15 +44,15 @@ Gebiet  Name  09-11 UTC  11-13 UTC  13-15 UTC
 
 15  Altmark  X ISOL DZ  X ISOL DZ  X ISOL DZ
 
-16  Fläming  X ISOL FZDZ  X ISOL DZ  X ISOL DZ
+16  Fläming  X ISOL DZ  X ISOL DZ  X ISOL DZ
 
-17  Havelland  X ISOL FZDZ  X ISOL DZ  X ISOL DZ
+17  Havelland  X ISOL DZ  X ISOL DZ  X ISOL DZ
 
-18  Barnim und Oderbruch  X ISOL FZDZ  X ISOL DZ  X ISOL DZ
+18  Barnim und Oderbruch  X ISOL DZ  X ISOL DZ  X ISOL DZ
 
-19  Dahme-Spree-Gebiet und Gubener Waldland  X ISOL FZDZ  X ISOL FZDZ  X ISOL DZ
+19  Dahme-Spree-Gebiet und Gubener Waldland  X ISOL DZ  X ISOL DZ  X ISOL DZ
 
-20  Magdeburger Börde und Nördliches Harzvorland  X ISOL FZDZ  X ISOL FZDZ  X ISOL DZ
+20  Magdeburger Börde und Nördliches Harzvorland  X ISOL DZ  X ISOL DZ  X ISOL DZ
 
 21  Harz  X ISOL FZDZ  X ISOL FZDZ  X ISOL FZDZ
 
@@ -66,7 +66,7 @@ Gebiet  Name  09-11 UTC  11-13 UTC  13-15 UTC
 
 26  Oberlausitz und Lausitzer Gebirge  X ISOL FZDZ  X ISOL FZDZ  X ISOL FZDZ
 
-27  Thüringer Wald  X ISOL FZDZ  X ISOL FZDZ  X ISOL FZDZ
+27  Thüringer Wald  M2 ISOL FZDZ  M2 ISOL FZDZ  M2 ISOL FZDZ
 
 28  Erzgebirge  X ISOL FZDZ  X ISOL FZDZ  X ISOL FZDZ
 
@@ -74,7 +74,7 @@ GAFOR-Einstufung RWZ Essen
 
 GAFOR Bereich RWZ Essen 07.12.2026
 
-Gebiet  Name  09-11 UTC  11-13 UTC  13-15 UTC
+Gebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC
 
 31  Niederrheinisches Tiefland  X  X  X
 
@@ -82,23 +82,23 @@ Gebiet  Name  09-11 UTC  11-13 UTC  13-15 UTC
 
 33  Ruhrgebiet und Ostwestfalen  X ISOL FG  X  X
 
-34  Niederrheinische Bucht  X ISOL FZFG  M5  M2
+34  Niederrheinische Bucht  M5 ISOL FG  M2  X
 
-35  Bergisches Land  X ISOL FZFG  X ISOL FG  X
+35  Bergisches Land  X ISOL FG  X ISOL FG  X ISOL FZFG
 
-36  Sauerland  X OCNL FZFG  X OCNL FG  X OCNL FG
+36  Sauerland  C ISOL FG  X ISOL FG  X OCNL FZFG
 
-37  Eifel  D3 ISOL FZFG  C ISOL FZFG  C ISOL FZFG
+37  Eifel  D3 ISOL FZFG  D3 ISOL FZFG  M6 ISOL FZFG
 
-38  Neuwieder Becken  X ISOL FZFG  X  M2
+38  Neuwieder Becken  X ISOL FZFG  X ISOL FZFG  X OCNL FZFG
 
-39  Westerwald  X ISOL FZFG  X ISOL FG  X ISOL FG
+39  Westerwald  X ISOL FZFG  X ISOL FZFG  X OCNL FZFG
 
 GAFOR-Einstufung FWZ Frankfurt
 
 GAFOR Bereich FWZ Frankfurt 07.12.2026
 
-Gebiet  Name  09-11 UTC  11-13 UTC  13-15 UTC
+Gebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC
 
 41  Hunsrück  X ISOL FZFG  M2 ISOL FZFG  D1 ISOL FZFG
 
@@ -128,7 +128,7 @@ GAFOR-Einstufung LBZ Muenchen
 
 GAFOR Bereich LBZ Muenchen 07.12.2026
 
-Gebiet  Name  09-11 UTC  11-13 UTC  13-15 UTC
+Gebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC
 
 54  Mainfranken und Nördliches Unterfranken  X ISOL FZFG  X ISOL FZFG  X ISOL FZFG
 
@@ -146,7 +146,7 @@ Gebiet  Name  09-11 UTC  11-13 UTC  13-15 UTC
 
 64  Oberpfälzer Wald  X ISOL FZFG  X ISOL FZFG  X ISOL FZFG
 
-71  Bodenseeraum  X ISOL FZFG  X ISOL FZFG  X
+71  Bodenseeraum  X  X  X
 
 72  Schwäbische Hochebene  X ISOL FZFG  X ISOL FZFG  X ISOL FZFG
 
@@ -158,13 +158,13 @@ Gebiet  Name  09-11 UTC  11-13 UTC  13-15 UTC
 
 76  Bayerischer Wald  X ISOL FZFG  X ISOL FZFG  X ISOL FZFG
 
-81  Westliches Alpenvorland  X ISOL FZFG  X ISOL FZFG  M2 ISOL FZFG
+81  Westliches Alpenvorland  X ISOL FZFG  X ISOL FZFG  X ISOL FZFG
 
 82  Östliches Alpenvorland  X ISOL FZFG  X ISOL FZFG  X ISOL FZFG
 
-83  Allgäuer Alpen  X ISOL FZFG  O ISOL FZFG  O
+83  Allgäuer Alpen  C ISOL FZFG  C ISOL FZFG  M6 ISOL FZFG
 
-84  Östliche Bayerische Alpen  X ISOL FZFG  X ISOL FZFG  X ISOL FZFG
+84  Östliche Bayerische Alpen  C ISOL FZFG  X ISOL FZFG  X ISOL FZFG
 
 GAFOR Legende
 
